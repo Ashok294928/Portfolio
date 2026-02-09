@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yerrabati Boya Ashok | Anime Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(120deg, #020024, #090979, #00d4ff);
+            color: #ffffff;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            background: radial-gradient(circle, #00d4ff, #020024);
+            box-shadow: 0 0 40px #00d4ff;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #00d4ff;
+            box-shadow: 0 0 25px #00d4ff;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #7dd3fc;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow: 0 0 10px #00d4ff;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,212,255,0.4);
+        }
+
+        section h2 {
+            color: #7dd3fc;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: rgba(0,0,0,0.5);
+            padding: 10px 15px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px #00d4ff;
+            font-size: 0.9rem;
+        }
+
+        .project {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0,0,0,0.4);
+            border-left: 4px solid #00d4ff;
+            border-radius: 8px;
+        }
+
+        .project p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+
+        .project a {
+            color: #00d4ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .cert-link {
+            color: #00d4ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .cert-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="https://github.com/Ashok294928/profile-pic/blob/main/WhatsApp%20Image%202026-02-09%20at%209.57.32%20PM.jpeg?raw=true" alt="Profile Picture">
+    <h1>Yerrabati Boya Ashok</h1>
+    <p>🌟 Student | Aspiring Software Engineer 🌟</p>
+</header>
+
+<nav>
+    <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+    <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
+    <a href="#projects"><i class="fa-solid fa-fire"></i> Projects</a>
+    <a href="#certs"><i class="fa-solid fa-certificate"></i> Certificates</a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+</nav>
+
+<section>
+    <h2><i class="fa-solid fa-star"></i> Introduction & Summary</h2>
+    <p>
+        I am a motivated student with a strong interest in programming and software development.
+        I enjoy learning new technologies and applying them through practical projects.
+        My aim is to build a strong foundation and grow into a skilled software professional.
+    </p>
+</section>
+
+<section id="about">
+    <h2><i class="fa-solid fa-user-ninja"></i> About Me</h2>
+    <p>
+        I believe in discipline, consistency, and continuous improvement.
+        I actively practice coding and explore modern development tools.
+        I am eager to work in a challenging environment that encourages learning and growth.
+    </p>
+</section>
+
+<section id="skills">
+    <h2><i class="fa-solid fa-laptop-code"></i> Skills & Technologies</h2>
+    <div class="skills">
+        <span><i class="fa-brands fa-cuttlefish"></i> C</span>
+        <span><i class="fa-brands fa-cuttlefish"></i> C++</span>
+        <span><i class="fa-brands fa-java"></i> Java</span>
+        <span><i class="fa-brands fa-python"></i> Python</span>
+        <span><i class="fa-brands fa-html5"></i> HTML</span>
+        <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span><i class="fa-brands fa-js"></i> JavaScript</span>
+        <span><i class="fa-solid fa-chart-column"></i> Power BI</span>
+        <span><i class="fa-solid fa-code"></i> VS Code</span>
+        <span><i class="fa-brands fa-git-alt"></i> Git</span>
+        <span><i class="fa-brands fa-github"></i> GitHub</span>
+        <span><i class="fa-brands fa-linux"></i> Linux</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+
+    <div class="project">
+        <h3>📘 <a href="https://github.com/Ashok294928/python-project" target="_blank">Python Project</a></h3>
+        <p>This project uses Python to explore core concepts like data structures and file handling.</p>
+        <p>The focus was on writing clean, modular code with real-world logic examples.</p>
+        <p>This repository shows my understanding of Python basics and practical problem solving.</p>
+    </div>
+
+    <div class="project">
+        <h3>📊 <a href="https://github.com/Ashok294928/Excel-dashboard" target="_blank">Excel Dashboard</a></h3>
+        <p>This dashboard project showcases my ability to analyze data visually with Excel tools.</p>
+        <p>I integrated interactive charts, filters, and summaries to interpret insights effectively.</p>
+        <p>The project demonstrates practical data handling and visualization skills for real use cases.</p>
+    </div>
+
+    <div class="project">
+        <h3>🌐 Portfolio Website</h3>
+        <p>This is this personal anime-style portfolio built using HTML and CSS.</p>
+        <p>The design is modern, colorful, and designed for clarity and impact.</p>
+        <p>The portfolio presents skills, projects, and contact information clearly for recruiters.</p>
+    </div>
+</section>
+
+<section id="certs">
+    <h2><i class="fa-solid fa-award"></i> Certifications</h2>
+    <ul>
+        <li><a class="cert-link" href="https://www.freecodecamp.org/certification/fccf378c128-56ec-4130-afbb-f9f6b97032d4/responsive-web-design" target="_blank">Responsive Web Design - freeCodeCamp</a></li>
+        <li><a class="cert-link" href="https:// Bits and bites  www.coursera.org/account/accomplishments/verify/242Q4MSRCYVJ" target="_blank">Coursera Certificate 1</a></li>
+        <li><a class="cert-link" href="https://www.coursera.org/account/accomplishments/verify/EBWJBYTNJ33X" target="_blank">Hardware & OS Certificate</a></li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2><i class="fa-solid fa-paper-plane"></i> Contact</h2>
+    <p><i class="fa-solid fa-envelope"></i> ashok@email.com</p>
+    <p><i class="fa-brands fa-github"></i> github.com/Ashok294928</p>
+    <p><i class="fa-brands fa-linkedin"></i> linkedin.com/in/ashok</p>
+</section>
+
+<footer>
+    <p>⚡ © 2026 Yerrabati Boya Ashok | Anime Portfolio ⚡</p>
+</footer>
+
+</body>
+</html>
